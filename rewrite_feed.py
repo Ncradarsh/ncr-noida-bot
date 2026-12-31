@@ -123,7 +123,8 @@ def collect_items():
             print(f"DEBUG: Title seen: {title[:80]}")  # Yahan dikhega feed mein kya hai
             if not is_local_news(title): continue
             body = e.content[0].get("value", "") if e.get("content") else e.get("summary", "")
-            items.append((title, e.link, body))
+if not is_local_news(title, body): continue
+items.append((title, e.link, body))
     print(f"DEBUG: Total items collected: {len(items)}")
     return items
 
