@@ -105,6 +105,7 @@ def fetch_page(url, fallback_html=""):
     except Exception as ex: print("Fetch error:", url, ex)
     
     if len(src) < 500 and fallback_html:
+        ...
         fallback_text = trafilatura.extract(fallback_html, include_tables=True) or re.sub(r"<[^>]+>", " ", fallback_html)
         if len(fallback_text) > len(src):
             src = fallback_text
