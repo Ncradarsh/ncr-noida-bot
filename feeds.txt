@@ -1,4 +1,4 @@
-# Delhi Direct Feeds
+# Noida Direct Feeds
 https://api.livehindustan.com/feeds/rss/noida/rssfeed.xml
 https://www.bhaskar.com/rss-v1--category-2052.xml
 https://feeds.feedburner.com/ndtvnews-india-news
