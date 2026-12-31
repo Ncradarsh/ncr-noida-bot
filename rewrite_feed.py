@@ -87,8 +87,10 @@ def save_seen(seen):
 def is_local_news(title, body=""):
     text = (title + " " + body).lower()
     keywords = [
-        "Noida", "new Noida", "Greater NOida", "Alpha Noida", "old Noida", "नोएडा", "अल्फा नोएडा", "अल्फा (Alpha) ग्रेटर नोएडा" 
-        "Noida Sector 62", "Dadri", "saket", "Atta Market Noida", "Noida Sector 15"
+        "noida", "new noida", "greater noida", "alpha noida", "old noida",
+        "नोएडा", "अल्फा नोएडा", "ग्रेटर नोएडा", "न्यू नोएडा",
+        "noida sector 62", "dadri", "atta market", "noida sector 15",
+        "gautam buddh nagar", "गौतम बुद्ध नगर", "gb nagar"
     ]
     return any(k in text for k in keywords)
 
